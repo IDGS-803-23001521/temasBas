@@ -29,4 +29,18 @@
         android:layout_gravity="center"
         android:text="Saludo" />
 
+    <Button
+        android:id="@+id/btn3"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:text="¿Qué número?" />
+
+    <Button
+        android:id="@+id/btn4"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:text="Archivo de texto" />
+
 </LinearLayout>
